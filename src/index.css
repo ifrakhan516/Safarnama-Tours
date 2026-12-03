@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600;700&family=Cairo:wght@400;500;600;700&family=Noto+Nastaliq+Urdu:wght@400;500;600&display=swap');
+
+:root {
+  font-family: 'Lato', sans-serif;
+  color: #0b1e38;
+  background: #f9fdfd;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  --navy: #002358;
+  --royal: #04439a;
+  --blue: #0d5da7;
+  --mist: #8ba6c0;
+  --slate: #576277;
+  --teal: #578398;
+  --green: #6f8b3a;
+  --forest: #3b4523;
+  --gold: #b6aa4e;
+  --snow: #f9fdfd;
+  --ink: #0b1e38;
+  --cloud: #eaf1f8;
+  --heading: 'Montserrat', sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+}
+
+* { box-sizing: border-box; }
+html { min-width: 320px; scroll-behavior: smooth; }
+body { margin: 0; min-width: 320px; min-height: 100vh; }
+body.rtl { font-family: 'Noto Nastaliq Urdu', 'Cairo', serif; }
+button, input, select, textarea { font: inherit; }
+button, a, select { -webkit-tap-highlight-color: transparent; }
+button { cursor: pointer; }
+a { color: inherit; text-decoration: none; }
+img { max-width: 100%; }
+::selection { color: white; background: var(--blue); }
